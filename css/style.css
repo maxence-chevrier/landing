@@ -1,0 +1,48 @@
+@import url("https://fonts.googleapis.com/css?family=Poppins:300,400,600");
+
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+
+body {
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  margin: 0;
+  background: linear-gradient(135deg, #000000, #1f2937);
+  color: #e5e7eb;
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+}
+
+a {
+  text-decoration: none;
+}
+
+.card {
+  background: rgba(20, 20, 20, 0.9);
+  padding: 30px;
+  border-radius: 12px;
+  margin-top: 40px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.7);
+  text-align: center;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+
+.card-gradient {
+  background: linear-gradient(135deg, #dc2626, #991b1b);
+  color: white;
+}
+
+.card-border {
+  background: transparent;
+  border: 2px solid #dc2626;
+}

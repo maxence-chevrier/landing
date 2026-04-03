@@ -1,0 +1,16 @@
+.btn-primary {
+  background: linear-gradient(135deg, #dc2626, #991b1b);
+  color: white;
+  padding: 12px 22px;
+  border-radius: 40px;
+  display: inline-block;
+  margin-top: 15px;
+  transition: 0.3s;
+  box-shadow: 0 5px 20px rgba(220,38,38,0.5);
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, #b91c1c, #7f1d1d);
+  box-shadow: 0 10px 30px rgba(220,38,38,0.8);
+}
